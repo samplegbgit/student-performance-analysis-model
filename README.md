@@ -1,0 +1,1 @@
+This model analyzes students' final percentage based on study hours per day
